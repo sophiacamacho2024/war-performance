@@ -3037,3 +3037,48 @@ a {
   width: 100%;
   max-width: 575px;
 }
+
+/* ========================================
+   BASEBALL & SOFTBALL CAMP CARDS
+   ======================================== */
+
+.camp-service-row {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 24px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.camp-service-row .service-card {
+  flex: 0 0 calc((100% - 48px) / 3);
+  width: calc((100% - 48px) / 3);
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .camp-service-row .service-card {
+    flex: 0 0 calc((100% - 24px) / 2);
+    width: calc((100% - 24px) / 2);
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .camp-service-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .camp-service-row .service-card {
+    flex: none;
+    width: 100%;
+  }
+}

@@ -7,6 +7,8 @@ import speedAgilityPhoto from "../assets/images/SpeedAgility.jpg"
 import oneOnOnePhoto from "../assets/images/oneonone.png"
 import facilityPhoto from "../assets/images/1indoor.jpeg"
 import programPhoto from "../assets/images/program.jpg"
+import baseballCampPhoto from "../assets/images/baseballcamp.jpeg"
+import softballCampPhoto from "../assets/images/softballcamp.jpeg"
 
 import training1 from "../assets/videos/training1.mp4"
 import training2 from "../assets/videos/training2.mp4"
@@ -228,6 +230,60 @@ function Home() {
               </p>
             </div>
           </a>
+
+{/* BASEBALL & SOFTBALL CAMPS */}
+<div className="camp-service-row">
+
+  {/* BASEBALL CAMPS */}
+  <a
+    className="card service-card"
+    href="https://book.warperformancefl.com/camps-and-clinic"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
+      src={baseballCampPhoto}
+      alt="Baseball camps at WAR Performance"
+      className="service-card-image"
+    />
+
+    <div className="service-card-content">
+      <h3>Baseball Camps</h3>
+
+      <p>
+        Develop your baseball skills with hands-on coaching,
+        focused drills, and competitive training designed to
+        help athletes improve their game.
+      </p>
+    </div>
+  </a>
+
+  {/* SOFTBALL CAMPS */}
+  <a
+    className="card service-card"
+    href="https://book.warperformancefl.com/camps-and-clinic"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
+      src={softballCampPhoto}
+      alt="Softball camps at WAR Performance"
+      className="service-card-image"
+    />
+
+    <div className="service-card-content">
+      <h3>Softball Camps</h3>
+
+      <p>
+        Build confidence and sharpen your softball skills
+        through specialized instruction, skill development,
+        and competitive training with experienced coaches.
+      </p>
+    </div>
+  </a>
+
+</div>
+
 
         </div>
       </section>
