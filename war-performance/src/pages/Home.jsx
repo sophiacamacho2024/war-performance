@@ -261,7 +261,7 @@ function Home() {
   {/* SOFTBALL CAMPS */}
   <a
     className="card service-card"
-    href="https://book.warperformancefl.com/camps-and-clinic"
+    href="https://book.warperformancefl.com/softball"
     target="_blank"
     rel="noreferrer"
   >
